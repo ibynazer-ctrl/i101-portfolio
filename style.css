@@ -1,0 +1,175 @@
+/* ===== Ibrahim Nazer – I101 Portfolio ===== */
+/* Shared stylesheet for index.html (About Me) and mywork.html (My Work) */
+
+:root {
+  --crimson: #990000;      /* IU crimson */
+  --firebrick: #b22222;    /* matches the color used in my R graphs */
+  --cream: #f7f3ee;
+  --ink: #1f1f1f;
+  --gray: #5a5a5a;
+  --card: #ffffff;
+  --border: #e4ddd3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--cream);
+}
+
+/* ---------- Header & navigation ---------- */
+header {
+  background-color: var(--crimson);
+  color: white;
+  padding: 2rem 1.5rem 1.25rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.5px;
+}
+
+header p.tagline {
+  margin: 0.4rem 0 1rem;
+  opacity: 0.9;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 0.75rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  border-bottom: 2px solid white;
+}
+
+/* ---------- Main layout ---------- */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--crimson);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  color: var(--firebrick);
+  margin-bottom: 0.4rem;
+}
+
+a {
+  color: var(--crimson);
+}
+
+/* ---------- Cards for each project ---------- */
+.project {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.caption {
+  color: var(--gray);
+}
+
+.open-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+/* Embeds (p5.js and Strudel) */
+.embed {
+  width: 100%;
+  height: 450px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #000;
+}
+
+/* R graph gallery */
+.gallery {
+  display: grid;
+  gap: 1.5rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+}
+
+figcaption {
+  font-size: 0.95rem;
+  color: var(--gray);
+  margin-top: 0.4rem;
+}
+
+/* About Me photo (optional) */
+.profile-photo {
+  float: right;
+  width: 180px;
+  margin: 0 0 1rem 1.5rem;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.reflection {
+  background: #fff8f8;
+  border-left: 5px solid var(--crimson);
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.9rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+  .profile-photo {
+    float: none;
+    display: block;
+    margin: 0 auto 1rem;
+  }
+  .embed {
+    height: 320px;
+  }
+}
